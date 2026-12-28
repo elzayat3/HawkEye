@@ -1,0 +1,106 @@
+
+# ==========================================
+# HawkEye - Git Ignore Configuration
+# ==========================================
+
+# Build directories
+build/
+build-*/
+out/
+bin/
+cmake-build-*/
+
+# Object files
+*.o
+*.obj
+*.lo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Static libraries
+*.a
+*.lib
+*.la
+
+# Shared libraries
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Executable files
+*.exe
+*.out
+*.app
+
+# Debug files
+*.d
+*.pdb
+*.dSYM/
+*.ilk
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+install_manifest.txt
+CMakeUserPresets.json
+
+# Ninja generated files
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Bazel generated directories
+/bazel-*
+
+# Testing and coverage
+Testing/
+coverage/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# Runtime logs
+*.log
+logs/
+
+# Runtime sockets
+*.sock
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.vscode/
+.idea/
+.cache/
+.vs/
+.clangd/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Core dumps
+core
+core.*
+
